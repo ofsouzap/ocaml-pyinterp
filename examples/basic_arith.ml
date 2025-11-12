@@ -1,0 +1,2 @@
+let () =
+  print_int (3 + 5)

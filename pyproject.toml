@@ -24,7 +24,10 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: CPython",
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
-dependencies = []
+dependencies = [
+  "pytest>=9.0.0",
+  "lark-parser>=0.12.0",
+]
 
 [project.urls]
 Documentation = "https://github.com/Ofsouzap/ocaml-pyinterp#readme"
